@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navm{   
+    padding: 20px; 
+    font-size: x-large;
+} 
+
+.hero img{
+   width: 50%;
+   padding-top: 30px;
+}
+
+.icon{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.img{
+    height: 700px;
+}
